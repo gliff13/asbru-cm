@@ -63,6 +63,7 @@ nav:
       - Coding standards: Contributing/CODING_STANDARD.md
       - Code of conduct: Contributing/CODE_OF_CONDUCT.md
       - Financially: Contributing/Financial_Contribution.md
+      - Translating: Contributing/translating.md
 
 markdown_extensions:
     - admonition
